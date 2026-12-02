@@ -1,0 +1,53 @@
+name: Build APK
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: "8.9"
+
+      - name: Build debug APK
+        shell: bash
+        run: |
+          set -o pipefail
+          gradle assembleDebug --no-daemon --stacktrace --console=plain 2>&1 | tee build.log
+
+      - name: Publish build log
+        if: always()
+        shell: bash
+        run: |
+          mkdir -p /tmp/logs
+          if [ -f build.log ]; then tail -n 500 build.log > /tmp/logs/build-tail.log; else echo "no log" > /tmp/logs/build-tail.log; fi
+          echo "status=${{ job.status }} sha=${{ github.sha }}" > /tmp/logs/status.txt
+          cd /tmp/logs
+          git init -q
+          git checkout -q -b logs
+          git add -A
+          git -c user.name=ci -c user.email=ci@users.noreply.github.com commit -q -m "build log for ${{ github.sha }}"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" logs
+
+      - name: Publish APK as a release
+        if: success()
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: build-${{ github.run_number }}
+          name: BS Draft (сборка ${{ github.run_number }})
+          make_latest: true
+          files: app/build/outputs/apk/debug/app-debug.apk
