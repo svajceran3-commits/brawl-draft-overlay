@@ -20,7 +20,7 @@ class Prefs(ctx: Context) {
         set(v) = p("api_key", v)
 
     var model: String
-        get() = g("model", "gemini-3.8-flash")
+        get() = g("model", "gemini-3.5-flash-lite")
         set(v) = p("model", v)
 
     var tag: String

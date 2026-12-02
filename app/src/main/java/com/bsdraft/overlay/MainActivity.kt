@@ -77,7 +77,7 @@ class MainActivity : Activity() {
         col.addView(how)
 
         etKey = field(col, "Ключ Gemini API (бесплатный)", prefs.apiKey, "", true, 1)
-        etModel = field(col, "Модель (при лимитах попробуй gemini-3.5-flash-lite)", prefs.model, "", false, 1)
+        etModel = field(col, "Модель (gemini-3.5-flash-lite — самая быстрая)", prefs.model, "", false, 1)
         etTag = field(col, "Тег игрока Brawl Stars (необязательно)", prefs.tag, "#ABC123", false, 1)
         etBrawlToken = field(col, "Ключ Brawl API (необязательно)", prefs.brawlToken, "", true, 1)
         etBrawlBase = field(col, "Адрес Brawl API", prefs.brawlBase, "", false, 1)
@@ -157,7 +157,7 @@ class MainActivity : Activity() {
 
     private fun saveAll() {
         prefs.apiKey = etKey.text.toString().trim()
-        prefs.model = etModel.text.toString().trim().ifEmpty { "gemini-3.8-flash" }
+        prefs.model = etModel.text.toString().trim().ifEmpty { "gemini-3.5-flash-lite" }
         prefs.tag = etTag.text.toString().trim()
         prefs.brawlToken = etBrawlToken.text.toString().trim()
         prefs.brawlBase = etBrawlBase.text.toString().trim().ifEmpty { "https://bsproxy.royaleapi.dev/v1" }

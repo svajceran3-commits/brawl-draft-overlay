@@ -152,7 +152,7 @@ class OverlayService : Service() {
 
     private fun capSize(): Pair<Int, Int> {
         val dm = metrics()
-        val scale = minOf(1f, 1500f / maxOf(dm.widthPixels, dm.heightPixels))
+        val scale = minOf(1f, 1280f / maxOf(dm.widthPixels, dm.heightPixels))
         val w = (dm.widthPixels * scale).toInt().coerceAtLeast(2)
         val h = (dm.heightPixels * scale).toInt().coerceAtLeast(2)
         return Pair(w, h)
@@ -357,7 +357,7 @@ class OverlayService : Service() {
         worker.execute {
             try {
                 val out = ByteArrayOutputStream()
-                bmp.compress(Bitmap.CompressFormat.JPEG, 72, out)
+                bmp.compress(Bitmap.CompressFormat.JPEG, 65, out)
                 val b64 = Base64.encodeToString(out.toByteArray(), Base64.NO_WRAP)
                 GeminiClient.streamAnswer(key, model, system, b64) { txt ->
                     main.post { say(txt) }

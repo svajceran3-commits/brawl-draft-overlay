@@ -42,27 +42,16 @@ object GeminiClient {
         for (m in chain) {
             if (!first) onText("Пробую другую модель: " + m + "…")
             first = false
-            var attempt = 0
-            while (attempt < 2) {
-                try {
-                    return streamOnce(apiKey, m, system, jpegBase64, onText)
-                } catch (e: ApiError) {
-                    last = e
-                    if (e.code == 503 || e.code == 500 || e.code == 504) {
-                        attempt++
-                        if (attempt < 2) {
-                            onText("Серверы Google заняты, повторяю…")
-                            Thread.sleep(2500)
-                        }
-                    } else if (e.code == 429 || e.code == 404) {
-                        break
-                    } else {
-                        throw RuntimeException("HTTP " + e.code + ": " + e.message)
-                    }
-                } catch (e: java.net.SocketTimeoutException) {
-                    last = e
-                    break
+            try {
+                return streamOnce(apiKey, m, system, jpegBase64, onText)
+            } catch (e: ApiError) {
+                last = e
+                // 503/500/504/429/404: сразу пробуем следующую модель, без ожидания
+                if (e.code != 503 && e.code != 500 && e.code != 504 && e.code != 429 && e.code != 404) {
+                    throw RuntimeException("HTTP " + e.code + ": " + e.message)
                 }
+            } catch (e: java.net.SocketTimeoutException) {
+                last = e
             }
         }
         val msg = if (last is ApiError) {
@@ -99,7 +88,7 @@ object GeminiClient {
             .put("contents", JSONArray().put(content))
             .put(
                 "generationConfig", JSONObject()
-                    .put("maxOutputTokens", 1500)
+                    .put("maxOutputTokens", 900)
                     .put("temperature", 0.4)
             )
 
@@ -107,7 +96,7 @@ object GeminiClient {
         val c = URL(url).openConnection() as HttpURLConnection
         c.requestMethod = "POST"
         c.connectTimeout = 15000
-        c.readTimeout = 90000
+        c.readTimeout = 40000
         c.doOutput = true
         c.setRequestProperty("Content-Type", "application/json")
         c.setRequestProperty("x-goog-api-key", apiKey)
