@@ -17,8 +17,64 @@ object GeminiClient {
         }
     }
 
-    /** Отправляет скриншот и стримит ответ. onText получает накопленный текст целиком. */
+    private class ApiError(val code: Int, msg: String) : RuntimeException(msg)
+
+    /** Запасные модели бесплатного уровня, если выбранная перегружена или недоступна. */
+    private val FALLBACKS = listOf("gemini-3.5-flash-lite", "gemini-3.1-flash-lite", "gemini-3.6-flash")
+
+    /**
+     * Отправляет скриншот и стримит ответ. onText получает накопленный текст целиком.
+     * При 503/500/504 (перегрузка) повторяет попытку, при 429/404 или упорной перегрузке
+     * переключается на запасную модель.
+     */
     fun streamAnswer(
+        apiKey: String,
+        model: String,
+        system: String,
+        jpegBase64: String,
+        onText: (String) -> Unit
+    ): String {
+        val chain = LinkedHashSet<String>()
+        chain.add(model.trim())
+        chain.addAll(FALLBACKS)
+        var last: Exception? = null
+        var first = true
+        for (m in chain) {
+            if (!first) onText("Пробую другую модель: " + m + "…")
+            first = false
+            var attempt = 0
+            while (attempt < 2) {
+                try {
+                    return streamOnce(apiKey, m, system, jpegBase64, onText)
+                } catch (e: ApiError) {
+                    last = e
+                    if (e.code == 503 || e.code == 500 || e.code == 504) {
+                        attempt++
+                        if (attempt < 2) {
+                            onText("Серверы Google заняты, повторяю…")
+                            Thread.sleep(2500)
+                        }
+                    } else if (e.code == 429 || e.code == 404) {
+                        break
+                    } else {
+                        throw RuntimeException("HTTP " + e.code + ": " + e.message)
+                    }
+                } catch (e: java.net.SocketTimeoutException) {
+                    last = e
+                    break
+                }
+            }
+        }
+        val msg = if (last is ApiError) {
+            if (last.code == 429) "Лимит бесплатного уровня исчерпан. Подожди минуту и нажми ▶ Анализ."
+            else "Все модели Gemini сейчас заняты (" + last.code + "). Подожди минуту и нажми ▶ Анализ."
+        } else {
+            "Нет ответа от Gemini. Проверь интернет и нажми ▶ Анализ."
+        }
+        throw RuntimeException(msg)
+    }
+
+    private fun streamOnce(
         apiKey: String,
         model: String,
         system: String,
@@ -60,12 +116,7 @@ object GeminiClient {
         val code = c.responseCode
         if (code != 200) {
             val raw = c.errorStream?.bufferedReader()?.readText() ?: ""
-            if (code == 429) {
-                throw RuntimeException(
-                    "Лимит бесплатного уровня. Подожди минуту или выбери модель gemini-3.5-flash-lite."
-                )
-            }
-            throw RuntimeException("HTTP " + code + ": " + errorText(raw))
+            throw ApiError(code, errorText(raw))
         }
 
         val sb = StringBuilder()
