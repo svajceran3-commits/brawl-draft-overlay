@@ -4,11 +4,19 @@ import android.content.Context
 
 class Prefs(ctx: Context) {
     companion object {
+        /** Поднимай при каждом обновлении встроенной меты: старая скачанная мета сбросится. */
+        const val META_REV = 3
         const val DEFAULT_META_URL =
             "https://raw.githubusercontent.com/svajceran3-commits/brawl-draft-overlay/main/app/src/main/assets/meta.txt"
     }
 
     private val sp = ctx.getSharedPreferences("bs", Context.MODE_PRIVATE)
+
+    init {
+        if (sp.getInt("meta_rev", 0) != META_REV) {
+            sp.edit().putString("meta", "").putString("meta_date", "").putInt("meta_rev", META_REV).apply()
+        }
+    }
 
     private fun g(k: String, d: String = ""): String = sp.getString(k, d) ?: d
     private fun p(k: String, v: String) {
@@ -22,6 +30,10 @@ class Prefs(ctx: Context) {
     var model: String
         get() = g("model", "gemini-3.5-flash-lite")
         set(v) = p("model", v)
+
+    var nick: String
+        get() = g("nick")
+        set(v) = p("nick", v)
 
     var tag: String
         get() = g("tag")

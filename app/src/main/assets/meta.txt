@@ -27,4 +27,39 @@
 - El Primo: Lou около 45%.
 Частый контрпик ко многим лидерам: Lou (против Hank, Bibi, El Primo, Bolt).
 
-Ограничения: по каждому режиму известны только топ-3, подробных списков нет. Если бравлера нет в этих списках, не называй для него числа.
+Ограничения: общие данные по режиму знают только топ-3. Если бравлера нет в списках, не называй для него числа.
+
+КАРТЫ Ranked (seemeta.com, окно с 3 ноября по 1 декабря 2026). Для каждой карты топ-5 по винрейту в формате «бравлер винрейт%/частота выбора%». Частота выбора 8% и выше означает надёжную статистику, ниже 3% означает редкий шумный пик. Названия карт английские, в игре они на русском (например «Зловредные поля» = Sneaky Fields). Данные карты важнее данных режима.
+Knockout:
+- Out in the Open: Brock 56.4/43.0; Mr. P 56.3/18.8; Pearl 55.1/32.0; Angelo 55.0/36.1; Ollie 55.5/1.7
+- New Horizons: Mr. P 56.6/17.3; Edgar 55.3/15.6; Sprout 55.0/10.9; Bolt 56.3/1.7; Pearl 54.3/18.1
+- Flaring Phoenix: Edgar 58.7/21.1; Brock 54.8/54.5; Mr. P 54.9/18.5; Doug 55.4/6.2; Bolt 56.7/0.9
+- Belle's Rock: Mr. P 57.3/18.6; Brock 54.4/55.5; Edgar 54.7/20.2; Ollie 55.0/3.5; Pearl 53.2/10.5
+- Goldarm Gulch: Pearl 56.2/27.9; Edgar 55.3/17.5; Brock 54.6/57.7; Mr. P 54.9/17.3; R-T 55.1/3.1
+- Flowing Springs: Mr. P 58.8/21.3; Angelo 55.6/32.2; Brock 53.1/60.7; Najia 53.3/34.1; Tick 53.7/10.9
+Bounty:
+- Hideout: Mr. P 58.0/15.6; Ollie 55.2/1.5; Bolt 54.2/3.4; Mortis 52.8/20.6; Vince 52.9/13.5
+- Dry Season: Mr. P 59.2/17.8; Bolt 60.0/2.0; Vince 54.0/16.5; Sprout 53.9/6.6; Brock 52.9/55.0
+- Shooting Star: Mr. P 58.3/16.5; Bolt 57.6/3.6; Sprout 53.7/9.5; Bo 53.8/3.2; Najia 52.4/25.1
+- Layer Cake: Mr. P 56.3/17.6; Bolt 58.0/1.1; Brock 54.2/53.7; Mortis 53.9/24.2; Surge 53.8/13.2
+Brawl Ball:
+- Center Stage: El Primo 55.6/9.6; Bibi 55.3/7.4; Emz 55.0/23.8; Buster 56.4/1.1; Mr. P 53.9/12.9
+- Triple Dribble: Lou 56.9/18.3; Bibi 55.7/11.1; Willow 55.3/20.2; Hank 55.9/5.6; El Primo 55.2/9.6
+- Pinball Dreams: Hank 59.5/3.2; Willow 56.8/11.4; Bibi 56.4/7.2; Jacky 60.8/0.5; El Primo 55.4/7.7
+- Sneaky Fields: Jacky 57.3/2.0; Emz 55.5/32.2; El Primo 55.3/15.6; Ash 55.6/7.3; Rosa 54.7/3.0
+Gem Grab:
+- Undermine: Mr. P 55.7/14.4; Bo 54.7/25.7; Janet 54.4/7.4; Tara 53.9/7.9; Bolt 55.1/1.7
+- Gem Fort: Bolt 57.9/1.9; Mr. P 56.0/13.8; Tara 55.3/8.4; Edgar 54.8/15.3; Surge 54.3/28.8
+- Double Swoosh: Mr. P 56.8/14.7; Bolt 57.3/2.7; Bo 55.1/27.3; Tara 54.9/13.1; Emz 53.8/29.7
+- Hard Rock Mine: Mr. P 55.9/15.7; El Primo 55.5/5.2; Bo 54.6/26.7; Bibi 55.3/5.0; Bolt 56.3/1.3
+Heist:
+- Hot Potato: Bibi 58.6/9.4; Melodie 57.4/33.8; Nita 57.1/11.7; Nori 56.8/26.2; Hank 59.7/0.6
+- Bridge Too Far: Nori 58.8/24.1; 8-Bit 57.7/38.3; Colt 56.3/59.1; Melodie 55.1/32.7; Bibi 56.7/1.3
+- Safe Zone: Nori 58.3/27.6; Melodie 57.8/31.5; Chuck 56.8/14.5; Jessie 55.3/9.7; Mr. P 55.1/5.9
+- Kaboom Canyon: Nori 58.8/25.5; Melodie 58.0/33.9; Bibi 58.9/2.1; Colette 54.9/46.8; Nita 56.5/2.3
+Hot Zone:
+- Ring of Fire: Chuck 61.2/7.6; Bo 58.2/38.3; Draco 60.3/2.7; Ash 59.2/1.6; Amber 56.2/32.4
+- Dueling Beetles: Chuck 59.8/8.4; Hank 58.5/2.8; Bo 55.6/31.5; Ollie 62.9/0.4; Amber 55.0/33.8
+- Open Business: Hank 62.7/3.6; Chuck 59.5/7.3; Juju 63.1/0.8; Larry & Lawrie 58.1/2.4; Mr. P 55.8/14.1
+- Parallel Plays: Juju 57.7/28.2; Hank 57.3/11.9; Chuck 57.7/9.0; Lou 57.1/19.1; Bibi 56.5/17.0
+Если карты нет в этом списке, не называй для неё цифры и скажи, что данных по карте нет.

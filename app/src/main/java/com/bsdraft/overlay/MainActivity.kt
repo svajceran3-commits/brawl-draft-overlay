@@ -33,6 +33,7 @@ class MainActivity : Activity() {
     private lateinit var status: TextView
     private lateinit var etKey: EditText
     private lateinit var etModel: EditText
+    private lateinit var etNick: EditText
     private lateinit var etTag: EditText
     private lateinit var etBrawlToken: EditText
     private lateinit var etBrawlBase: EditText
@@ -78,6 +79,7 @@ class MainActivity : Activity() {
 
         etKey = field(col, "Ключ Gemini API (бесплатный)", prefs.apiKey, "", true, 1)
         etModel = field(col, "Модель (gemini-3.5-flash-lite — самая быстрая)", prefs.model, "", false, 1)
+        etNick = field(col, "Мой ник в игре (по нему помощник найдёт твою очередь пика)", prefs.nick, "Как в драфте на экране", false, 1)
         etTag = field(col, "Тег игрока Brawl Stars (необязательно)", prefs.tag, "#ABC123", false, 1)
         etBrawlToken = field(col, "Ключ Brawl API (необязательно)", prefs.brawlToken, "", true, 1)
         etBrawlBase = field(col, "Адрес Brawl API", prefs.brawlBase, "", false, 1)
@@ -158,6 +160,7 @@ class MainActivity : Activity() {
     private fun saveAll() {
         prefs.apiKey = etKey.text.toString().trim()
         prefs.model = etModel.text.toString().trim().ifEmpty { "gemini-3.5-flash-lite" }
+        prefs.nick = etNick.text.toString().trim()
         prefs.tag = etTag.text.toString().trim()
         prefs.brawlToken = etBrawlToken.text.toString().trim()
         prefs.brawlBase = etBrawlBase.text.toString().trim().ifEmpty { "https://bsproxy.royaleapi.dev/v1" }
