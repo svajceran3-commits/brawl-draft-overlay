@@ -82,3 +82,111 @@ Hot Zone:
 - RED Canids: Heist 81%, Brawl Ball 71%, слабее Bounty 56%. Пики: Lumi 15 (80%), Otis 14 (79%), Crow 12, Stu 12, Kaze 12, Emz 11 (91%). Банят Crow, Otis, Ruffs, Angelo, Pierce.
 Про играют свой набор карт (например Pinhole Punt, Crystal Arcade, Deathcap Trap), который частично отличается от карт Ranked. Данные про-драфта на ноябрь 2026 могут устареть после патча.
 
+КОНТРЫ (seemeta.com, Ranked, 30 дней; пары от 300 боёв). Формат «Бравлер: кто его контрит и его винрейт против этого противника». Чем число ниже, тем жёстче контра. Если враг выбрал бравлера X, ищи в строке X тех, кого можно взять в ответ. Если у моего кандидата в строке есть вражеский бравлер, кандидат плох.
+Hank: Lou 43.9, Frank 47.9
+Mr. P: Bibi 45.4, Edgar 48.3
+Bibi: Lou 44.7
+Bolt: Bibi 43, Gale 48.1, Melodie 48.3, Lou 48.6
+Juju: Alli 41.6, Brock 46.4, Piper 48.4
+Bo: Chuck 45.3, Starr Nova 47.4
+Chuck: Nori 47.1, Melodie 47.5
+Edgar: R-T 47.2, Lou 47.5, Pearl 48.4
+Melodie: Bea 47.3, Belle 48.3, Surge 48.4
+Ash: Frank 46.9, Lou 47.1, Emz 47.9
+Emz: Juju 42.8, Willow 44.4, Ziggy 44.4, Lou 47.7
+Angelo: Nori 45, Melodie 47.3, 8-Bit 47.4
+El Primo: R-T 44.1, Lou 45.4, Melodie 45.9, Sirius 48.6
+Ollie: Edgar 43.9, Angelo 44.4, Melodie 45, Vince 46.9
+Surge: Chuck 44.1
+Willow: Nori 46.7, Larry & Lawrie 46.9, Brock 47.4, Lou 48.1
+Nita: Emz 45.2, Jessie 46.4
+8-Bit: Bo 43.6, Mina 45.3, Dynamike 47
+Trunk: Lou 42.7, Colette 48.5, Spike 48.7, Amber 49
+Lou: Angelo 44.5, Belle 46.7, Piper 48.2, Brock 48.9
+Nori: Doug 38.4, Gene 41.3, Gray 42.8, Mortis 46.7
+Tara: Mr. P 41, Emz 45, Penny 47.5, Frank 48.4
+Sprout: Edgar 37.9, Mortis 42.4, Mico 44.8, Gigi 45.1
+Janet: Piper 44.9, Najia 46.9, Mortis 47.8
+Jessie: Nori 45, Nani 46.7
+Pearl: Mr. P 42, Bo 43.6, Chester 47.6, Gale 48.4
+Rosa: Shelly 43.4, Lou 44, Frank 45.9, Colt 46.5
+Brock: Melodie 43.7, Nori 43.9, Kaze 44.5, Colette 45.9
+Spike: Sprout 44.6, Grom 44.9, Mico 45.9, Brock 47.1
+Doug: Lou 39.6, Vince 44.5, Gale 45.7, Rico 46.8
+Damian: Lou 44.6, Brock 47, Sirius 47.5, Bull 47.8
+Larry & Lawrie: Gray 41.4, Najia 43.3, Mandy 43.6, Tick 44.9
+Rico: Sprout 44.5
+Gray: Emz 42.3, Vince 47.3, Charlie 48.2, Brock 48.6
+Mortis: Hank 35.4, Shelly 42.3, Bull 44.3
+Colette: Surge 44.6, Sirius 45.3, Stu 46.2, Spike 46.7
+Starr Nova: Angelo 39.7, Pearl 46.4, Piper 47.9
+Amber: Chuck 43.6, Edgar 44.9, Jessie 45, Nori 45.3
+Bull: Lou 40, Sirius 45.6, Gale 47, Griff 47.5
+Chester: Juju 40.3, Barley 46.3, Spike 48.1, Sirius 48.3
+Jacky: Lou 38.3, Griff 47.4
+Vince: Chuck 42, Edgar 45.3, Alli 46.7, Spike 48.4
+Alli: Shelly 39.1, Edgar 42.5, Melodie 43.3, Bull 43.7
+Barley: Piper 36.6, Nori 38.8, Edgar 38.9, Mortis 43.4
+Kenji: Bull 44.1, Lou 44.8, Rico 46, Buzz 46.4
+Eve: Nori 38.3, Sprout 40.8, Carl 47.2, Colt 48
+Piper: 8-Bit 43.6, Kaze 44.9, Najia 48, Colt 48.3
+Shelly: Lou 40.4, Nita 41.9, Gale 47.5, Otis 47.7
+Carl: Bibi 40.8, El Primo 41.6, Melodie 42.5
+Draco: Lou 39.5, Emz 40.7, Sirius 41.4, Gale 46.4
+Kaze: Nori 42.4, Melodie 42.5, Colette 44.9, Penny 47.6
+Mandy: 8-Bit 41.9, Colette 44.8, Colt 46, Brock 47.6
+Najia: Edgar 40.8, Doug 42.6, Vince 46.8, Brock 47.1
+Colt: Nori 43.2, Stu 45.4, Chester 45.5, Rico 46.4
+Sirius: Edgar 43.6, Carl 44.1, Brock 44.4, Tick 44.6
+Leon: Mr. P 37.1, Vince 43.8, Penny 43.9, Mandy 47.3
+Stu: Hank 37.5, Chuck 38.8, Rosa 38.8, Spike 46.1
+Buster: Lou 42.9, Colette 45.2, Brock 46
+Grom: Gigi 36, Edgar 38.6, Mortis 40.8, Mico 45.3
+Glowy: Emz 38.9, Vince 41.5, Griff 44.9, Colette 46.1
+Mico: Kenji 37.2, Melodie 38.6, Doug 39.4, Nori 41.9
+Mina: Emz 43.2, Surge 44.3, Vince 45.8, Mortis 46.1
+R-T: Colette 43.7, Colt 45.7, Brock 45.8, Mandy 46
+Belle: Sprout 42.7, Brock 46.3, Najia 47, Mandy 47.1
+Gale: Larry & Lawrie 41.6, Barley 44, Sirius 45.4, Spike 45.7
+Finx: Emz 42.2, Amber 44.5, Spike 44.9
+Nani: 8-Bit 39.7, Kaze 42.2, Colette 45.3, Colt 45.7
+Sandy: Emz 41.9, Lou 42.8, Mortis 43.2, Rico 44.9
+Ziggy: Edgar 37.5, Melodie 39.8, Mortis 41.3, Gray 43.4
+Clancy: Mr. P 35.2, Bo 42, Lou 42.6, Sirius 43.7
+Griff: Bo 42.5, Meeple 46.6, Amber 46.8, Stu 47.3
+Moe: Larry & Lawrie 37.6, Mr. P 39.4, Tara 41.8, Gigi 42.9
+Darryl: Sirius 40.7, Colette 43.1, Cordelius 44.3, Otis 44.7
+Frank: Lou 38.9, Bo 39.8, Colette 43.6, Dynamike 44.9
+Gus: Mr. P 39.1, Sprout 42.7, Vince 44.4, Brock 45.7
+Tick: Mr. P 37, Mortis 43.2, Pearl 43.2, Cordelius 43.4
+Lily: Doug 34.4, Ash 35.8, Tara 37.6, Bull 42.7
+Penny: Bibi 35.2, Kenji 40.1, Nori 40.9, Alli 41.2
+Squeak: Bibi 36.3, Chuck 36.5, Kenji 39.5, Edgar 40.6
+Maisie: Mr. P 38.1, Barley 40.3, Gale 45.4
+Otis: Larry & Lawrie 36.5, Sprout 39.1, Mina 44, Penny 45.5
+Fang: Doug 35.8, Mr. P 37.1, Gale 42.9, Frank 43
+Bea: Mr. P 34.6, Najia 40.5, Brock 42.8, Squeak 44.8
+Gigi: Hank 32.6, Bibi 36.7, Chester 42, Colette 42.1
+Lola: Nori 36.3
+Buzz: Juju 36.6, Larry & Lawrie 37.8, Chuck 37.9, 8-Bit 40.1
+Gene: Emz 35.8, Brock 41.6, Vince 42.3, Mandy 43.1
+Jae-Yong: Mina 42.8
+Poco: El Primo 36.5, Emz 39.7, Bo 39.8, Barley 40.8
+Meeple: Juju 35, Mr. P 35.3, Kenji 37.2, Sprout 39
+Charlie: Emz 38.6, Carl 38.8, Brock 41.1
+Cordelius: Angelo 35.5, Juju 36.8, 8-Bit 39.9, Sirius 41.6
+Max: Poco 38.2, Emz 39, Surge 40.6, Vince 41.7
+Cosmo: Chuck 34.8, Edgar 39.3, Vince 41.7, Gale 42.6
+Pam: Griff 43.5
+Byron: Mr. P 36.1, Sprout 39.8, Brock 42.9, Tick 43
+Dynamike: Mortis 35.7, Gray 38.5, Edgar 38.9, Cordelius 41.2
+Meg: Mortis 39.6
+Wendy: Mr. P 34.2, Melodie 39.1, Gale 42.1
+Berry: Ash 33.5, Bibi 36.2, Lou 37, Barley 40.4
+Crow: Mr. P 33.2, Jessie 38.2, Mico 39.8, Belle 39.9
+Ruffs: Sprout 35.1, Alli 39.1, Brock 40.7, Spike 41
+Lumi: Barley 36.8, Bo 36.9, Spike 41.4, Stu 41.9
+Pierce: Chuck 35.4, Mr. P 35.5, Bo 37.2, Amber 42.2
+Kit: R-T 34.9, Vince 37.7, Brock 40.3, Mandy 41
+Shade: R-T 35.5, Melodie 36.9, Lou 38.2, Gus 42.5
+Бравлеров, которых нет в списке, или у кого нет заметных контр, считай без жёстких контр. Эти данные общие по всем режимам и картам.
