@@ -31,7 +31,7 @@ object GeminiClient {
         apiKey: String,
         model: String,
         system: String,
-        jpegBase64: String,
+        images: List<String>,
         onText: (String) -> Unit
     ): String {
         val chain = LinkedHashSet<String>()
@@ -43,7 +43,7 @@ object GeminiClient {
             if (!first) onText("Пробую другую модель: " + m + "…")
             first = false
             try {
-                return streamOnce(apiKey, m, system, jpegBase64, onText)
+                return streamOnce(apiKey, m, system, images, onText)
             } catch (e: ApiError) {
                 last = e
                 // 503/500/504/429/404: сразу пробуем следующую модель, без ожидания
@@ -67,22 +67,29 @@ object GeminiClient {
         apiKey: String,
         model: String,
         system: String,
-        jpegBase64: String,
+        images: List<String>,
         onText: (String) -> Unit
     ): String {
         val sysInstr = JSONObject()
             .put("parts", JSONArray().put(JSONObject().put("text", system)))
-        val image = JSONObject()
-            .put(
-                "inlineData", JSONObject()
-                    .put("mimeType", "image/jpeg")
-                    .put("data", jpegBase64)
+        val parts = JSONArray()
+        for (img in images) {
+            parts.put(
+                JSONObject().put(
+                    "inlineData", JSONObject()
+                        .put("mimeType", "image/jpeg")
+                        .put("data", img)
+                )
             )
+        }
+        val note = if (images.size > 1) {
+            " Первое изображение: весь экран. Второе: увеличенный левый фрагмент с колонками команд (слоты, номера очереди, портреты врагов). Врагов читай по второму изображению."
+        } else ""
         val question = JSONObject()
-            .put("text", "Что сейчас на экране и что мне пикнуть или забанить?")
+            .put("text", "Что сейчас на экране и что мне пикнуть или забанить?" + note)
         val content = JSONObject()
             .put("role", "user")
-            .put("parts", JSONArray().put(image).put(question))
+            .put("parts", parts.put(question))
         val body = JSONObject()
             .put("systemInstruction", sysInstr)
             .put("contents", JSONArray().put(content))

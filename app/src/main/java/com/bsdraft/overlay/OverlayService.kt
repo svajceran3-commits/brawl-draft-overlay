@@ -59,6 +59,9 @@ class OverlayService : Service() {
     private var latest: Bitmap? = null
 
     @Volatile
+    private var forceNext = false
+
+    @Volatile
     private var lastConvert = 0L
 
     @Volatile
@@ -152,7 +155,7 @@ class OverlayService : Service() {
 
     private fun capSize(): Pair<Int, Int> {
         val dm = metrics()
-        val scale = minOf(1f, 1280f / maxOf(dm.widthPixels, dm.heightPixels))
+        val scale = minOf(1f, 1920f / maxOf(dm.widthPixels, dm.heightPixels))
         val w = (dm.widthPixels * scale).toInt().coerceAtLeast(2)
         val h = (dm.heightPixels * scale).toInt().coerceAtLeast(2)
         return Pair(w, h)
@@ -179,7 +182,8 @@ class OverlayService : Service() {
             if (img != null) {
                 try {
                     val now = SystemClock.uptimeMillis()
-                    if (now - lastConvert > 600) {
+                    if (forceNext || now - lastConvert > 600) {
+                        forceNext = false
                         lastConvert = now
                         latest = toBitmap(img)
                     }
@@ -354,20 +358,51 @@ class OverlayService : Service() {
         val key = prefs.apiKey
         val model = prefs.model
         val system = Prompt.system(prefs, bundledMeta())
+        val before = bmp
+        // Прячем своё окно на мгновение, чтобы оно не закрывало слоты команд на кадре
+        forceNext = true
+        root.visibility = View.INVISIBLE
         worker.execute {
             try {
-                val out = ByteArrayOutputStream()
-                bmp.compress(Bitmap.CompressFormat.JPEG, 65, out)
-                val b64 = Base64.encodeToString(out.toByteArray(), Base64.NO_WRAP)
-                GeminiClient.streamAnswer(key, model, system, b64) { txt ->
+                var waited = 0
+                while (latest === before && waited < 1200) {
+                    Thread.sleep(50)
+                    waited += 50
+                }
+                val frame = latest ?: before
+                main.post { root.visibility = View.VISIBLE }
+                val images = ArrayList<String>()
+                images.add(jpegB64(scaleMax(frame, 1280), 65))
+                if (frame.width > frame.height) {
+                    val cw = (frame.width * 0.36f).toInt().coerceIn(2, frame.width)
+                    val crop = Bitmap.createBitmap(frame, 0, 0, cw, frame.height)
+                    images.add(jpegB64(crop, 78))
+                }
+                GeminiClient.streamAnswer(key, model, system, images) { txt ->
                     main.post { say(txt) }
                 }
             } catch (e: Exception) {
                 main.post { say("Ошибка: " + e.message) }
             } finally {
+                main.post { root.visibility = View.VISIBLE }
                 busy = false
             }
         }
+    }
+
+    private fun scaleMax(b: Bitmap, max: Int): Bitmap {
+        val m = maxOf(b.width, b.height)
+        if (m <= max) return b
+        val k = max.toFloat() / m
+        return Bitmap.createScaledBitmap(
+            b, (b.width * k).toInt().coerceAtLeast(2), (b.height * k).toInt().coerceAtLeast(2), true
+        )
+    }
+
+    private fun jpegB64(b: Bitmap, quality: Int): String {
+        val out = ByteArrayOutputStream()
+        b.compress(Bitmap.CompressFormat.JPEG, quality, out)
+        return Base64.encodeToString(out.toByteArray(), Base64.NO_WRAP)
     }
 
     private fun toggleAuto() {
@@ -391,12 +426,34 @@ class OverlayService : Service() {
         }
     }
 
-    private fun changedCells(a: IntArray, b: IntArray): Int {
+    private fun changedCells(a: IntArray, b: IntArray, mask: BooleanArray): Int {
         var n = 0
         for (i in a.indices) {
-            if (Math.abs(a[i] - b[i]) > 25) n++
+            if (!mask[i] && Math.abs(a[i] - b[i]) > 25) n++
         }
         return n
+    }
+
+    /** Клетки сетки 32x18, закрытые нашим окном: их игнорируем, чтобы не реагировать на свой текст. */
+    private fun overlayMask(): BooleanArray {
+        val m = BooleanArray(32 * 18)
+        try {
+            val loc = IntArray(2)
+            root.getLocationOnScreen(loc)
+            val dm = metrics()
+            val x0 = loc[0].toFloat() / dm.widthPixels * 32
+            val x1 = (loc[0] + root.width).toFloat() / dm.widthPixels * 32
+            val y0 = loc[1].toFloat() / dm.heightPixels * 18
+            val y1 = (loc[1] + root.height).toFloat() / dm.heightPixels * 18
+            for (cy in 0 until 18) {
+                for (cx in 0 until 32) {
+                    if (cx + 1 > x0 && cx < x1 && cy + 1 > y0 && cy < y1) m[cy * 32 + cx] = true
+                }
+            }
+        } catch (e: Exception) {
+            // без маски
+        }
+        return m
     }
 
     private val tick = object : Runnable {
@@ -406,7 +463,7 @@ class OverlayService : Service() {
             if (b != null && !busy && SystemClock.uptimeMillis() - lastCall > 8000) {
                 val sig = signature(b)
                 val prev = lastSig
-                if (prev == null || changedCells(prev, sig) >= 4) {
+                if (prev == null || changedCells(prev, sig, overlayMask()) >= 4) {
                     lastSig = sig
                     autoCalls++
                     if (autoCalls > MAX_AUTO_CALLS) {
