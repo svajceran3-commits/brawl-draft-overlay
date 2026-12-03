@@ -5,7 +5,7 @@ import android.content.Context
 class Prefs(ctx: Context) {
     companion object {
         /** Поднимай при каждом обновлении встроенной меты: старая скачанная мета сбросится. */
-        const val META_REV = 3
+        const val META_REV = 4
         const val DEFAULT_META_URL =
             "https://raw.githubusercontent.com/svajceran3-commits/brawl-draft-overlay/main/app/src/main/assets/meta.txt"
     }
@@ -34,6 +34,10 @@ class Prefs(ctx: Context) {
     var nick: String
         get() = g("nick")
         set(v) = p("nick", v)
+
+    var proTeam: String
+        get() = g("pro_team")
+        set(v) = p("pro_team", v)
 
     var tag: String
         get() = g("tag")

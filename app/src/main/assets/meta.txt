@@ -63,3 +63,22 @@ Hot Zone:
 - Open Business: Hank 62.7/3.6; Chuck 59.5/7.3; Juju 63.1/0.8; Larry & Lawrie 58.1/2.4; Mr. P 55.8/14.1
 - Parallel Plays: Juju 57.7/28.2; Hank 57.3/11.9; Chuck 57.7/9.0; Lou 57.1/19.1; Bibi 56.5/17.0
 Если карты нет в этом списке, не называй для неё цифры и скажи, что данных по карте нет.
+
+ПРО-ДРАФТ. Brawl Stars World Finals 2026 (Токио, 20-22 ноября 2026). 1 место NAVI (в финале 4:3 против FUT), 2 FUT, 3 Team Elektros, 4 ZETA DIVISION, 5-6 HMBLE и Totem, 7-8 Bounty Hunters и Tribe, 9-10 NOVO и Team Heretics, 11-12 Crazy Raccoon и RED Canids. Источники: brawlytics.pro (официальные сеты и скримы сезона 2026), brawlstats.org. Про играют тройками с отработанными пулами и общением, поэтому используй их как ориентир по банам и приоритетам, а не копируй слепо: смотри, есть ли бравлер у меня.
+Что банят и пикают про: на самом финале мира чаще всего банили Lou (62 бана, 68% сетов), далее Amber (34), Mandy (23), Najia (22), 8-Bit (21), Colette (20). Чаще всего пикали Ruffs (24), Chester (23), Gus (22), Surge (18), Brock (18). За весь сезон 2026 почти каждая команда чаще всего банит Crow (от 14% до 29% сетов), затем Emz, Colette, Surge, Pierce, Kit, Shade, 8-Bit. Самые частые пики сезона у лучших команд: Ruffs, Otis, Chester, Mina, Pierce, Kaze, Emz.
+Про-баны по картам (скримы и официальные сеты): Triple Dribble: NAVI банят Lou, Amber, Stu; FUT банят Lou и Rico (10 из 12 сетов), Amber. Hard Rock Mine: FUT банят Lou и Rico (8 из 12), Gale. Crystal Arcade: NAVI банят Mr. P (8 из 12); FUT банят Amber и Gale. Hot Potato: NAVI банят Colette, Rico, Otis; FUT банят Amber и Colette. Safe Zone: NAVI банят 8-Bit, Colette, Amber.
+Команды (лучшие режимы; частые пики с числом сетов и винрейтом; баны команды):
+- NAVI (Nowy297, GeRo, Enraged): Brawl Ball 76%, Knockout 72%, слабее Bounty 52%. Пики: Ruffs 23 (70%), Mina 17, Chester 13, Max 12 (75%), Penny 12 (75%), Colette 12. Банят Crow, Colette, Najia, Amber, 8-Bit. С первым пиком 67% побед.
+- FUT (Angelboy, Guesti, Nob?): Knockout 87%, Gem Grab 85%, Bounty 81%, слабее Heist 70%. Пики: Ruffs 34 (77%), Chester 23 (91%), Mina 21 (86%), Otis 19 (84%), Angelo 19, Byron 17. Фирменные: Mina и Chester, Mortis и Brock, Ruffs и Gus. Банят Crow, Kit, Shade, Surge, Colette. С первым пиком 84% побед.
+- Team Elektros: Heist 96%, Bounty и Hot Zone 87%, слабее Brawl Ball 67%. Пики: Ruffs 20 (85%), Otis 19 (84%), Kaze 14 (93%), Kenji 13, Meeple 11, Mina 11. Банят Crow, Emz, Kit, 8-Bit, Najia.
+- ZETA DIVISION: Heist 84%, Gem Grab 83%, Hot Zone 81%, слабее Bounty 74%. Пики: Pierce 20 (80%), Mortis 17 (88%), Emz 15 (87%), Chester 13, Kaze 12 (100%), Leon 12. Банят Kit, Crow, Shade, 8-Bit, Surge.
+- HMBLE: Brawl Ball и Hot Zone 80%, слабее Gem Grab 60%. Пики: Otis 22, Pierce 20 (70%), Chester 18, Crow 13 (92%), Lumi 12, Gus 11. Банят Crow, Ruffs, Brock, Colette, Emz.
+- Totem: Brawl Ball и Knockout 68%, слабее Gem Grab 52%. Пики: Leon 18, Stu 17, Mina 15, Ruffs 15, Chester 14, Otis 13 (85%). Банят Crow, Surge, Colette, Emz, Lou.
+- Bounty Hunters: Heist 87%, слабее Bounty 65%. Пики: Kaze 15 (100%), Pierce 14, Gray 13 (85%), Spike 13 (85%), Ash 13, Ruffs 12. Банят Crow, Emz, Pierce, Ruffs, Colette.
+- Tribe: Gem Grab 89%, Hot Zone 78%, слабее Bounty 58%. Пики: Otis 18, Griff 14 (86%), Kaze 14, Pierce 13 (85%), Leon 13, Brock 12. Банят Crow, Pierce, Surge, Angelo, Ruffs.
+- NOVO: Gem Grab 74%, слабее Hot Zone 52%. Пики: Chester 21 (38%), Leon 19, Charlie 12, Lily 11, Shade 11, Meeple 10. Банят Crow, 8-Bit, Surge, Leon, Shade.
+- Team Heretics: Knockout 74%, Hot Zone 73%, слабее Heist 43%. Пики: Kaze 18, Otis 13, Charlie 12, Ruffs 12, Chester 11, Mina 9 (89%). Банят Crow, Emz, Pierce, 8-Bit, Lou.
+- Crazy Raccoon (чемпионы 2025): Heist 82%, Hot Zone 81%, слабее Brawl Ball 59%. Пики: Ruffs 22 (77%), Emz 18 (89%), Charlie 16, Mina 15 (80%), Chester 14, Stu 14. Банят Leon, Starr Nova, Crow, Shade, Emz.
+- RED Canids: Heist 81%, Brawl Ball 71%, слабее Bounty 56%. Пики: Lumi 15 (80%), Otis 14 (79%), Crow 12, Stu 12, Kaze 12, Emz 11 (91%). Банят Crow, Otis, Ruffs, Angelo, Pierce.
+Про играют свой набор карт (например Pinhole Punt, Crystal Arcade, Deathcap Trap), который частично отличается от карт Ranked. Данные про-драфта на ноябрь 2026 могут устареть после патча.
+
