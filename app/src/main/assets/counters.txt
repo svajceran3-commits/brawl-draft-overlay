@@ -1,0 +1,107 @@
+Hank | Lou 43.9, Dynamike 52.6, Frank 47.9, Emz 49.8, Brock 51.0
+Mr. P | Edgar 48.3, Amber 53.3, Berry 56.0, Bibi 45.4, Squeak 56.9
+Bibi | Lou 44.7, Colette 51.0, Gale 51.8, Pierce 52.8, Lumi 54.2
+Bolt | Gale 48.1, Bibi 43.0, Gus 53.0, Lou 48.6, Melodie 48.3
+Juju | Brock 46.4, Alli 41.6, Piper 48.4, Mandy 49.7, Max 49.1
+Bo | Mortis 49.9, Mina 49.1, Starr Nova 47.4, Mico 49.3, Chuck 45.3
+Chuck | Colt 49.7, Nori 47.1, Melodie 47.5, Mico 50.1, Colette 51.9
+Edgar | Griff 51.3, Gale 49.5, R-T 47.2, Lou 47.5, Pearl 48.4
+Melodie | Belle 48.3, Bea 47.3, Surge 48.4, Amber 51.4, Spike 50.0
+Ash | Lumi 53.2, Lou 47.1, Frank 46.9, Gale 50.4, Emz 47.9
+Emz | Lou 47.7, Willow 44.4, Dynamike 52.9, Ziggy 44.4, Juju 42.8
+Angelo | Nori 45.0, Colette 50.0, 8-Bit 47.4, Gray 49.7, Melodie 47.3
+El Primo | Colette 48.9, Lou 45.4, Sirius 48.6, Melodie 45.9, R-T 44.1
+Ollie | Edgar 43.9, Vince 46.9, Angelo 44.4, Melodie 45.0, Mortis 49.3
+Surge | Sirius 50.1, Chuck 44.1, Spike 50.5, Chester 50.9, Rico 50.8
+Willow | Brock 47.4, Larry & Lawrie 46.9, Tick 48.2, Lou 48.1, Nori 46.7
+Nita | Emz 45.2, Jessie 46.4, Lumi 53.3, Griff 52.6, Rico 50.0
+8-Bit | Bo 43.6, Colette 49.5, Penny 49.8, Mina 45.3, Dynamike 47.0
+Trunk | Lou 42.7, Colette 48.5, Griff 50.9, Amber 49.0, Spike 48.7
+Lou | Piper 48.2, Brock 48.9, Belle 46.7, Angelo 44.5, Spike 49.6
+Nori | Gray 42.8, Doug 38.4, Gene 41.3, Mortis 46.7, Gus 49.0
+Tara | Emz 45.0, Mr. P 41.0, Penny 47.5, Shade 53.5, Frank 48.4
+Sprout | Edgar 37.9, Mortis 42.4, Mico 44.8, Gigi 45.1, Gray 48.1
+Janet | Piper 44.9, Mortis 47.8, Najia 46.9, Otis 50.8, Gus 51.8
+Jessie | Nori 45.0, Shade 51.1, Nani 46.7, Colt 50.3, Mico 50.0
+Pearl | Bo 43.6, Griff 49.7, Chester 47.6, Gale 48.4, Mr. P 42.0
+Rosa | Lou 44.0, Shelly 43.4, Gale 47.3, Frank 45.9, Colt 46.5
+Brock | Colt 47.0, Colette 45.9, Melodie 43.7, Kaze 44.5, Nori 43.9
+Spike | Mico 45.9, Brock 47.1, Grom 44.9, Mandy 48.2, Sprout 44.6
+Doug | Lou 39.6, Griff 48.1, Gale 45.7, Vince 44.5, Rico 46.8
+Damian | Lou 44.6, Brock 47.0, Bull 47.8, Sirius 47.5
+Larry & Lawrie | Mandy 43.6, Gray 41.4, Tick 44.9, Najia 43.3, Mortis 46.6
+Rico | Gigi 49.3, Sprout 44.5, Tick 49.1, Berry 52.9, Squeak 51.8
+Gray | Squeak 50.6, Emz 42.3, Vince 47.3, Brock 48.6, Charlie 48.2
+Mortis | Bull 44.3, Shelly 42.3, Hank 35.4, Griff 49.5, Gus 49.7
+Colette | Sirius 45.3, Stu 46.2, Surge 44.6, Spike 46.7, Rico 47.7
+Starr Nova | Angelo 39.7, Buzz 49.4, Pearl 46.4, Piper 47.9, Shade 53.8
+Amber | Mico 47.1, Edgar 44.9, Nori 45.3, Jessie 45.0, Chuck 43.6
+Bull | Lou 40.0, Griff 47.5, Sirius 45.6, Gale 47.0, Otis 48.6
+Chester | Spike 48.1, Sirius 48.3, Juju 40.3, Barley 46.3, Amber 49.3
+Jacky | Lou 38.3, Griff 47.4
+Vince | Edgar 45.3, Squeak 51.2, Chuck 42.0, Spike 48.4, Alli 46.7
+Alli | Bull 43.7, Edgar 42.5, Mortis 45.6, Shelly 39.1, Melodie 43.3
+Barley | Edgar 38.9, Nori 38.8, Mortis 43.4, Piper 36.6, Shade 49.5
+Kenji | Rico 46.0, Bull 44.1, Buzz 46.4, Lou 44.8, Gale 48.0
+Eve | Nori 38.3, Colt 48.0, Sprout 40.8, Squeak 50.4, Carl 47.2
+Piper | Squeak 49.9, 8-Bit 43.6, Kaze 44.9, Najia 48.0, Colt 48.3
+Shelly | Lou 40.4, Griff 48.5, Gale 47.5, Nita 41.9, Otis 47.7
+Carl | Melodie 42.5, El Primo 41.6, Bibi 40.8, Buzz 49.7, Gus 49.5
+Draco | Emz 40.7, Lou 39.5, Sirius 41.4, Amber 46.9, Gale 46.4
+Kaze | Colette 44.9, Nori 42.4, Melodie 42.5, Colt 48.8, Penny 47.6
+Mandy | Colt 46.0, Colette 44.8, 8-Bit 41.9, Squeak 49.5, Brock 47.6
+Najia | Edgar 40.8, Brock 47.1, Squeak 50.3, Doug 42.6, Vince 46.8
+Colt | Nori 43.2, Rico 46.4, Stu 45.4, Chester 45.5, Meeple 46.5
+Sirius | Dynamike 47.3, Carl 44.1, Brock 44.4, Edgar 43.6, Tick 44.6
+Leon | Mr. P 37.1, Vince 43.8, Penny 43.9, Griff 47.6, Mandy 47.3
+Stu | Spike 46.1, Sirius 46.3, Chuck 38.8, Rosa 38.8, Hank 37.5
+Buster | Brock 46.0, Lou 42.9, Colette 45.2
+Grom | Mortis 40.8, Edgar 38.6, Gigi 36.0, Shade 47.9, Mico 45.3
+Glowy | Vince 41.5, Griff 44.9, Emz 38.9, Colette 46.1, Pierce 52.5
+Mico | Melodie 38.6, Nori 41.9, Kenji 37.2, Doug 39.4, Colt 46.8
+Mina | Mandy 46.7, Mortis 46.1, Surge 44.3, Vince 45.8, Emz 43.2
+R-T | Colette 43.7, Brock 45.8, Mandy 46.0, Colt 45.7, Squeak 48.1
+Belle | Brock 46.3, Sprout 42.7, Mandy 47.1, Najia 47.0, Squeak 49.4
+Gale | Spike 45.7, Sirius 45.4, Barley 44.0, Amber 47.4, Larry & Lawrie 41.6
+Finx | Amber 44.5, Emz 42.2, Spike 44.9
+Nani | 8-Bit 39.7, Colt 45.7, Max 49.2, Kaze 42.2, Colette 45.3
+Sandy | Emz 41.9, Mortis 43.2, Rico 44.9, Lou 42.8
+Ziggy | Edgar 37.5, Mortis 41.3, Gray 43.4, Mina 43.5, Melodie 39.8
+Clancy | Mr. P 35.2, Sirius 43.7, Rico 45.6, Lou 42.6, Bo 42.0
+Griff | Meeple 46.6, Bo 42.5, Stu 47.3, Amber 46.8, Dynamike 49.4
+Moe | Gigi 42.9, Larry & Lawrie 37.6, Spike 46.0, Mr. P 39.4, Tara 41.8
+Darryl | Colette 43.1, Cordelius 44.3, Sirius 40.7, Griff 46.4, Otis 44.7
+Frank | Lou 38.9, Dynamike 44.9, Colette 43.6, Bo 39.8, Griff 46.8
+Gus | Vince 44.4, Mr. P 39.1, Brock 45.7, Sprout 42.7, Mandy 46.7
+Tick | Mr. P 37.0, Mortis 43.2, Brock 45.0, Cordelius 43.4, Pearl 43.2
+Lily | Doug 34.4, Tara 37.6, Ash 35.8, Griff 46.1, Bull 42.7
+Penny | Nori 40.9, Bibi 35.2, Kenji 40.1, Carl 44.9, Alli 41.2
+Squeak | Edgar 40.6, Kenji 39.5, Bibi 36.3, Bo 40.8, Chuck 36.5
+Maisie | Barley 40.3, Shade 49.1, Gale 45.4, Mr. P 38.1
+Otis | Larry & Lawrie 36.5, Mina 44.0, Sprout 39.1, Meeple 46.1, Penny 45.5
+Fang | Griff 44.7, Gale 42.9, Doug 35.8, Mr. P 37.1, Frank 43.0
+Bea | Najia 40.5, Mr. P 34.6, Brock 42.8, Byron 47.0, Squeak 44.8
+Gigi | Stu 43.2, Bibi 36.7, Hank 32.6, Chester 42.0, Colette 42.1
+Lola | Nori 36.3
+Buzz | Gale 43.3, Larry & Lawrie 37.8, Juju 36.6, Chuck 37.9, 8-Bit 40.1
+Gene | Brock 41.6, Mandy 43.1, Squeak 45.4, Vince 42.3, Emz 35.8
+Jae-Yong | Mina 42.8
+Poco | Lou 41.1, Emz 39.7, El Primo 36.5, Bo 39.8, Barley 40.8
+Meeple | Mr. P 35.3, Brock 42.7, Kenji 37.2, Sprout 39.0, Juju 35.0
+Charlie | Brock 41.1, Carl 38.8, Emz 38.6
+Cordelius | Chester 42.0, Sirius 41.6, Angelo 35.5, 8-Bit 39.9, Juju 36.8
+Max | Vince 41.7, Poco 38.2, Emz 39.0, Surge 40.6, Chester 42.5
+Cosmo | Amber 43.0, Chuck 34.8, Gale 42.6, Edgar 39.3, Vince 41.7
+Pam | Griff 43.5
+Byron | Brock 42.9, Mr. P 36.1, Tick 43.0, Sprout 39.8, Squeak 46.2
+Dynamike | Mortis 35.7, Edgar 38.9, Cordelius 41.2, Brock 41.5, Gray 38.5
+Meg | Mortis 39.6
+Wendy | Mr. P 34.2, Gale 42.1, Melodie 39.1
+Berry | Lou 37.0, Griff 42.9, Barley 40.4, Ash 33.5, Bibi 36.2
+Crow | Mr. P 33.2, Mico 39.8, Jessie 38.2, Belle 39.9, Mandy 41.6
+Ruffs | Sprout 35.1, Spike 41.0, Byron 43.6, Brock 40.7, Alli 39.1
+Lumi | Barley 36.8, Stu 41.9, Bo 36.9, Spike 41.4, Amber 42.5
+Pierce | Bo 37.2, Squeak 44.3, Chuck 35.4, Amber 42.2, Mr. P 35.5
+Kit | R-T 34.9, Vince 37.7, Brock 40.3, Mandy 41.0, Buzz 41.4
+Shade | R-T 35.5, Melodie 36.9, Griff 43.1, Lou 38.2, Gus 42.5
+Bonnie | Nani 44.5

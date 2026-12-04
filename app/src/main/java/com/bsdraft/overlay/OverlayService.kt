@@ -378,9 +378,7 @@ class OverlayService : Service() {
                     val crop = Bitmap.createBitmap(frame, 0, 0, cw, frame.height)
                     images.add(jpegB64(crop, 78))
                 }
-                GeminiClient.streamAnswer(key, model, system, images) { txt ->
-                    main.post { say(txt) }
-                }
+                runPipeline(key, model, images, system)
             } catch (e: Exception) {
                 main.post { say("Ошибка: " + e.message) }
             } finally {
@@ -388,6 +386,98 @@ class OverlayService : Service() {
                 busy = false
             }
         }
+    }
+
+    // ---------- двухшаговый разбор: чтение драфта и выбор по статистике ----------
+
+    private fun runPipeline(key: String, model: String, images: List<String>, legacySystem: String) {
+        Engine.load(applicationContext)
+        main.post { say("Читаю драфт…") }
+        val raw = GeminiClient.streamAnswer(
+            key, model, Prompt.extractSystem(prefs), images,
+            "Прочитай драфт на экране и верни JSON.", true, 800
+        ) { }
+        val st = Engine.parseState(raw)
+        if (st == null) {
+            // не удалось разобрать: старый режим одним запросом
+            GeminiClient.streamAnswer(key, model, legacySystem, images) { txt ->
+                main.post { say(txt) }
+            }
+            return
+        }
+        if (st.phase != "ban" && st.phase != "pick") {
+            val extra = if (st.note.isNotBlank()) " " + st.note else ""
+            main.post { say("Драфт на экране не найден." + extra) }
+            return
+        }
+        val pool = Engine.poolFrom(prefs.profile)
+        val head = StringBuilder("КАРТА: ").append(Engine.mapTitle(st))
+        val cands: List<Cand>
+        if (st.phase == "pick") {
+            cands = Engine.picks(st, pool)
+            head.append("\n").append(Engine.orderLine(st))
+            head.append("\n").append(Engine.enemiesLine(st, cands))
+        } else {
+            cands = Engine.bans(st)
+        }
+        if (st.banned.isNotEmpty()) head.append("\nЗабанено: ").append(st.banned.joinToString(", "))
+        if (st.note.isNotBlank()) head.append("\n(не уверен: ").append(st.note).append(")")
+        val headText = head.toString()
+        main.post { say(headText + "\n…") }
+        if (cands.isEmpty()) {
+            main.post { say(headText + "\nКандидатов нет. Нажми ▶ Анализ ещё раз.") }
+            return
+        }
+        val brief = buildBrief(st, cands, pool)
+        val answer: String
+        try {
+            answer = GeminiClient.streamAnswer(
+                key, model, Prompt.finalSystem(prefs, bundledMeta()), emptyList(), brief, false, 600
+            ) { txt -> main.post { say(headText + "\n" + txt) } }
+        } catch (e: Exception) {
+            val top = cands[0]
+            val tag = if (st.phase == "pick") "ПИК" else "БАН"
+            main.post { say(headText + "\n" + tag + " (по статистике): " + top.name + " — " + top.why) }
+            return
+        }
+        val fixed = fixAnswer(answer, st.phase, cands)
+        if (fixed != answer) main.post { say(headText + "\n" + fixed) }
+    }
+
+    private fun buildBrief(st: DraftState, cands: List<Cand>, pool: Set<String>?): String {
+        val sb = StringBuilder()
+        sb.append("ФАЗА: ").append(if (st.phase == "pick") "ПИК" else "БАН").append("\n")
+        sb.append("РЕЖИМ И КАРТА: ").append(Engine.mapTitle(st)).append("\n")
+        if (st.phase == "pick") {
+            sb.append(Engine.orderLine(st)).append("\n")
+            val a = Engine.allies(st)
+            val e = Engine.enemies(st)
+            sb.append("СОЮЗНИКИ: ").append(if (a.isEmpty()) "никого" else a.joinToString(", ")).append("\n")
+            sb.append("ВРАГИ: ").append(if (e.isEmpty()) "никого" else e.joinToString(", ")).append("\n")
+        }
+        sb.append("ЗАБАНЕНО (нельзя): ")
+            .append(if (st.banned.isEmpty()) "неизвестно" else st.banned.joinToString(", ")).append("\n")
+        sb.append(if (st.phase == "pick") "КАНДИДАТЫ НА ПИК (лучший первый):\n" else "КАНДИДАТЫ НА БАН (лучший первый):\n")
+        sb.append(Engine.candidatesText(cands))
+        if (pool != null) sb.append("Кандидаты выбраны из моих бравлеров с Power 11.\n")
+        return sb.toString()
+    }
+
+    /** Если модель назвала бравлера вне списка кандидатов, подставляем лучшего по статистике. */
+    private fun fixAnswer(text: String, phase: String, cands: List<Cand>): String {
+        val tag = if (phase == "pick") "ПИК:" else "БАН:"
+        val lines = text.lines().toMutableList()
+        for (i in lines.indices) {
+            val ln = lines[i].trim()
+            if (ln.startsWith(tag)) {
+                val name = ln.removePrefix(tag).substringBefore("—").substringBefore(";").trim()
+                val c = Engine.canon(name)
+                val ok = c != null && cands.any { it.name == c }
+                if (!ok) lines[i] = tag + " " + cands[0].name + " — по статистике (" + cands[0].why + ")"
+                break
+            }
+        }
+        return lines.joinToString("\n")
     }
 
     private fun scaleMax(b: Bitmap, max: Int): Bitmap {

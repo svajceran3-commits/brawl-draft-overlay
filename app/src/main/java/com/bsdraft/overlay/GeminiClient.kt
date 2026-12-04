@@ -32,6 +32,9 @@ object GeminiClient {
         model: String,
         system: String,
         images: List<String>,
+        userText: String? = null,
+        json: Boolean = false,
+        maxTokens: Int = 900,
         onText: (String) -> Unit
     ): String {
         val chain = LinkedHashSet<String>()
@@ -43,7 +46,7 @@ object GeminiClient {
             if (!first) onText("Пробую другую модель: " + m + "…")
             first = false
             try {
-                return streamOnce(apiKey, m, system, images, onText)
+                return streamOnce(apiKey, m, system, images, userText, json, maxTokens, onText)
             } catch (e: ApiError) {
                 last = e
                 // 503/500/504/429/404: сразу пробуем следующую модель, без ожидания
@@ -63,11 +66,20 @@ object GeminiClient {
         throw RuntimeException(msg)
     }
 
+    private fun genConfig(json: Boolean, maxTokens: Int): JSONObject {
+        val g = JSONObject().put("maxOutputTokens", maxTokens).put("temperature", 0.3)
+        if (json) g.put("responseMimeType", "application/json")
+        return g
+    }
+
     private fun streamOnce(
         apiKey: String,
         model: String,
         system: String,
         images: List<String>,
+        userText: String?,
+        json: Boolean,
+        maxTokens: Int,
         onText: (String) -> Unit
     ): String {
         val sysInstr = JSONObject()
@@ -82,22 +94,18 @@ object GeminiClient {
                 )
             )
         }
-        val note = if (images.size > 1) {
+        val note = if (userText == null && images.size > 1) {
             " Первое изображение: весь экран. Второе: увеличенный левый фрагмент с колонками команд (слоты, номера очереди, портреты врагов). Врагов читай по второму изображению."
         } else ""
         val question = JSONObject()
-            .put("text", "Что сейчас на экране и что мне пикнуть или забанить?" + note)
+            .put("text", userText ?: ("Что сейчас на экране и что мне пикнуть или забанить?" + note))
         val content = JSONObject()
             .put("role", "user")
             .put("parts", parts.put(question))
         val body = JSONObject()
             .put("systemInstruction", sysInstr)
             .put("contents", JSONArray().put(content))
-            .put(
-                "generationConfig", JSONObject()
-                    .put("maxOutputTokens", 900)
-                    .put("temperature", 0.4)
-            )
+            .put("generationConfig", genConfig(json, maxTokens))
 
         val url = BASE + model.trim() + ":streamGenerateContent?alt=sse"
         val c = URL(url).openConnection() as HttpURLConnection
